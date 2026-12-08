@@ -1593,7 +1593,7 @@ h5 {
 }
 
 #Mockup {
-  padding-top: 1.25rem !important;
+  padding-top: clamp(5rem, 7vw, 6rem) !important;
   padding-bottom: clamp(1.5rem, 3vw, 2rem) !important;
 }
 
@@ -3610,23 +3610,23 @@ textarea:focus-visible {
   }
 
   #Mockup .mockup-carousel {
-    --orbit-radius: clamp(68px, 22vw, 86px);
-    height: clamp(190px, 54vw, 220px);
+    --orbit-radius: clamp(78px, 25vw, 100px);
+    height: clamp(220px, 60vw, 250px);
   }
 
   #Mockup .mockup-face-phone {
-    width: clamp(95px, 25vw, 120px);
-    height: clamp(145px, 38vw, 155px);
+    width: clamp(125px, 44vw, 175px);
+    height: clamp(190px, 54vw, 215px);
   }
 
   #Mockup .mockup-face-tablet {
-    width: clamp(120px, 36vw, 145px);
-    height: clamp(105px, 32vw, 130px);
+    width: clamp(190px, 68vw, 260px);
+    height: clamp(130px, 42vw, 160px);
   }
 
   #Mockup .mockup-face-desktop {
-    width: clamp(125px, 38vw, 150px);
-    height: clamp(85px, 26vw, 105px);
+    width: clamp(205px, 74vw, 280px);
+    height: clamp(115px, 35vw, 145px);
   }
 }
 
