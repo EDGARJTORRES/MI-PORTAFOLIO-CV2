@@ -3609,6 +3609,10 @@ textarea:focus-visible {
     gap: 0.8rem;
   }
 
+  #Mockup {
+    padding-top: clamp(7rem, 22vw, 8rem) !important;
+  }
+
   #Mockup .mockup-carousel {
     --orbit-radius: clamp(78px, 25vw, 100px);
     height: clamp(220px, 60vw, 250px);
