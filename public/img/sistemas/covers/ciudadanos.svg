@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="110" y1="0" x2="1050" y2="630" gradientUnits="userSpaceOnUse"><stop stop-color="#DDF1F4"/><stop offset="1" stop-color="#B9D8E7"/></linearGradient>
+    <linearGradient id="building" x1="390" y1="80" x2="800" y2="500" gradientUnits="userSpaceOnUse"><stop stop-color="#F9FCFC"/><stop offset="1" stop-color="#DCE8EB"/></linearGradient>
+    <filter id="shadow" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#26475B" flood-opacity=".2"/></filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v630H0z"/>
+  <circle cx="1030" cy="111" r="60" fill="#FFF0BD"/>
+  <path d="M0 486c214-55 390-44 596 0 223 47 382 40 604-15v159H0V486Z" fill="#92C9A8"/>
+  <g fill="#638C81" opacity=".8">
+    <path d="M56 282h177v204H56z"/><path d="M38 282h213l-20-35H58l-20 35Z"/>
+    <path d="M969 253h171v233H969z"/><path d="M951 253h207l-22-35H973l-22 35Z"/>
+  </g>
+  <g filter="url(#shadow)">
+    <path d="M368 128h463v393H368z" fill="url(#building)"/>
+    <path d="M338 130h523l-29-64H367l-29 64Z" fill="#496F87"/>
+    <path d="M397 164h405v28H397z" fill="#DCE8EB"/>
+    <path d="M426 224h43v192h-43zm82 0h43v192h-43zm82 0h43v192h-43zm82 0h43v192h-43zm82 0h43v192h-43z" fill="#F8FBFB"/>
+    <path d="M407 420h385v101H407z" fill="#547C91"/>
+    <path d="M553 421h91v100h-91z" fill="#D8E9E9"/>
+    <path d="M585 451h26v70h-26z" fill="#547C91"/>
+    <path d="M598 88v64m-31-32h62" stroke="#E8C56C" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <g>
+    <path d="M80 449c0-47 38-85 85-85s85 38 85 85v111H80V449Z" fill="#477F97"/>
+    <circle cx="165" cy="340" r="48" fill="#C68C69"/>
+    <path d="M137 332c4-40 54-57 83-23 8 9 10 20 8 31-12-9-24-16-38-18-18 10-34 13-53 10Z" fill="#384A54"/>
+    <path d="M914 454c0-44 36-80 80-80s80 36 80 80v106H914V454Z" fill="#D07F61"/>
+    <circle cx="994" cy="345" r="45" fill="#D8A17C"/>
+    <path d="M955 341c3-44 68-58 90-18 4 8 5 18 2 28-14-14-31-21-51-20-13 9-27 12-41 10Z" fill="#4B4445"/>
+  </g>
+  <g transform="translate(256 378)">
+    <circle cx="30" cy="30" r="27" fill="#F0BE58"/><path d="M18 30h24M30 18v24" stroke="white" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(854 379)">
+    <circle cx="30" cy="30" r="27" fill="#55B994"/><path d="m18 30 8 8 17-18" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
