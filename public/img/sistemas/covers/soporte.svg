@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="71" y1="0" x2="1110" y2="630" gradientUnits="userSpaceOnUse"><stop stop-color="#DAEFF5"/><stop offset="1" stop-color="#BED1ED"/></linearGradient>
+    <linearGradient id="headset" x1="372" y1="95" x2="817" y2="537" gradientUnits="userSpaceOnUse"><stop stop-color="#4BC8C3"/><stop offset="1" stop-color="#367B9D"/></linearGradient>
+    <filter id="shadow" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#355B78" flood-opacity=".2"/></filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v630H0z"/>
+  <circle cx="1050" cy="107" r="56" fill="#FFF1C7"/>
+  <circle cx="131" cy="105" r="6" fill="#fff"/><circle cx="214" cy="177" r="8" fill="#fff"/><circle cx="1007" cy="286" r="6" fill="#fff"/>
+  <path d="M0 520c200-61 371-62 600-11s392 52 600-11v132H0V520Z" fill="#A8C6D9"/>
+  <g filter="url(#shadow)">
+    <path d="M385 313c0-122 96-220 215-220s215 98 215 220v73h-62v-73c0-87-68-157-153-157s-153 70-153 157v73h-62v-73Z" fill="url(#headset)"/>
+    <rect x="351" y="315" width="112" height="202" rx="48" fill="#24546F"/>
+    <rect x="739" y="315" width="112" height="202" rx="48" fill="#24546F"/>
+    <rect x="368" y="336" width="76" height="159" rx="37" fill="#52C7C3"/>
+    <rect x="758" y="336" width="76" height="159" rx="37" fill="#52C7C3"/>
+    <path d="M800 474c0 69-54 125-121 125h-72" stroke="#24546F" stroke-width="29" stroke-linecap="round"/>
+    <rect x="568" y="575" width="90" height="34" rx="17" fill="#F0A167"/>
+    <circle cx="802" cy="581" r="33" fill="#F0A167"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="480" y="232" width="240" height="178" rx="18" fill="#FBFDFE"/>
+    <rect x="480" y="232" width="240" height="38" rx="18" fill="#EAF3F6"/>
+    <circle cx="502" cy="251" r="5" fill="#F07868"/><circle cx="520" cy="251" r="5" fill="#F2C45B"/><circle cx="538" cy="251" r="5" fill="#56BD93"/>
+    <rect x="510" y="294" width="180" height="15" rx="7.5" fill="#D8E4E9"/>
+    <rect x="510" y="322" width="140" height="11" rx="5.5" fill="#E4ECEF"/>
+    <rect x="510" y="351" width="180" height="36" rx="12" fill="#4BBBAF"/>
+    <path d="m587 370 12 11 24-25" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(901 380)">
+    <circle cx="55" cy="55" r="55" fill="#F4A56E"/>
+    <path d="M35 55h40M55 35v40" stroke="white" stroke-width="8" stroke-linecap="round"/>
+  </g>
+</svg>

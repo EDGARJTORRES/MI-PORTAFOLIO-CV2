@@ -90,16 +90,13 @@ document.addEventListener("DOMContentLoaded", function() {
 document.addEventListener("DOMContentLoaded", function () {
     const navbar = document.querySelector(".navbar-custom");
 
-    // Al cargar la página, la navbar es transparente
-    navbar.classList.add("transparent");
+    function updateNavbarBackground() {
+        navbar.classList.toggle("transparent", window.scrollY <= 50);
+    }
 
-    window.addEventListener("scroll", function () {
-        if (window.scrollY > 50) { 
-            navbar.classList.remove("transparent"); // Se vuelve opaca
-        } else {
-            navbar.classList.add("transparent"); // Permanece transparente en la parte superior
-        }
-    });
+    updateNavbarBackground();
+
+    window.addEventListener("scroll", updateNavbarBackground, { passive: true });
 });
 
 document.addEventListener("DOMContentLoaded", function () {
@@ -118,23 +115,21 @@ document.addEventListener("DOMContentLoaded", function () {
 //cambiar colores a texto
 function cambiarEstilos(color) {
     document.documentElement.style.setProperty("--color-tema", color);
-    const darkThemeTextColors = {
-        "rgb(99, 6, 6)": "#ff7272",
-        "rgb(16, 228, 217)": "#16e4d9",
-        "rgb(7, 75, 7)": "#69c775",
-        "rgb(255, 60, 0)": "#ff7043"
+    const lightThemeTextColors = {
+        "rgb(99, 6, 6)": "#7f1d1d",
+        "rgb(16, 228, 217)": "#00796f",
+        "rgb(7, 75, 7)": "#166534",
+        "rgb(255, 60, 0)": "#b93800"
     };
+    const textColor = lightThemeTextColors[color] || "#7f1d1d";
     document.documentElement.style.setProperty(
         "--color-tema-texto",
-        darkThemeTextColors[color] || "#ff7272"
+        textColor
     );
+    document.documentElement.style.setProperty("--color-tema-claro", textColor);
     document.querySelectorAll("#colorMenu [data-theme-color]").forEach(function (button) {
         button.setAttribute("aria-pressed", String(button.dataset.themeColor === color));
     });
-
-    // Cambia el color del texto
-    let elementos = document.querySelectorAll(".texto-cambiable");
-    elementos.forEach(el => el.style.color = color);
 
     // Cambia el color del borde
     let navbar = document.querySelector(".navbar-custom");
@@ -157,19 +152,19 @@ function cambiarEstilos(color) {
     if (logo) {
         switch (color) {
             case "rgb(99, 6, 6)": 
-                logo.src = "imagenes/logoparafondonegro-removebg-preview.png";
+                logo.src = "public/img/imagenes/logoparafondonegro-removebg-preview.png";
                 break;
             case "rgb(16, 228, 217)": 
-                logo.src = "imagenes/log2-removebg-preview.png";
+                logo.src = "public/img/imagenes/log2-removebg-preview.png";
                 break;
             case "rgb(7, 75, 7)": 
-                logo.src = "imagenes/log4-removebg-preview.png";
+                logo.src = "public/img/imagenes/log4-removebg-preview.png";
                 break;
             case "rgb(255, 60, 0)": 
-                logo.src = "imagenes/logo3-removebg-preview.png";
+                logo.src = "public/img/imagenes/logo3-removebg-preview.png";
                 break;
             default:
-                logo.src = "imagenes/logoparafondonegro-removebg-preview.png"; // Logo por defecto
+                logo.src = "public/img/imagenes/logoparafondonegro-removebg-preview.png"; // Logo por defecto
         }
     }
     // cambia el color del boton de regreso al menu
@@ -257,6 +252,46 @@ document.addEventListener("DOMContentLoaded", function () {
     galleryItems.forEach(function (item, index) {
         item.addEventListener("click", function () {
             openLightbox(index);
+        });
+    });
+
+    document.querySelectorAll("#projects .project-icon").forEach(function (icon) {
+        const project = icon.closest(".project-item");
+        const firstImage = project && project.querySelector(".project-gallery-item");
+
+        if (!firstImage) {
+            return;
+        }
+
+        icon.setAttribute("role", "button");
+        icon.setAttribute("tabindex", "0");
+        icon.setAttribute("aria-label", "Abrir galería del proyecto");
+        icon.style.cursor = "pointer";
+
+        function openProjectGallery() {
+            openLightbox(galleryItems.indexOf(firstImage));
+        }
+
+        icon.addEventListener("click", openProjectGallery);
+        icon.addEventListener("keydown", function (event) {
+            if (event.key === "Enter" || event.key === " ") {
+                event.prevent();
+                openProjectGallery();
+            }
+        });
+    });
+
+    document.querySelectorAll("#projects .project-gallery-open").forEach(function (button) {
+        const project = button.closest(".project-item");
+        const firstImage = project && project.querySelector(".project-gallery-item");
+
+        if (!firstImage) {
+            button.hidden = true;
+            return;
+        }
+
+        button.addEventListener("click", function () {
+            openLightbox(galleryItems.indexOf(firstImage));
         });
     });
 
