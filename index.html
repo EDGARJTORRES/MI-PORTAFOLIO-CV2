@@ -103,33 +103,37 @@
         <div class="shape-01"></div>
         <br>
     </section>
-    <section id="SobreMi">
-        <div class="content">
-            <div class="text-container">
-                <h2 class="display-3 text-white">Sobre <span class="texto-cambiable" style="color: rgb(119, 5, 5);">Mí</span></h2>
-                <p class="lead text-slate-200">
-                    Egresado de la carrera de Ingeniería de Sistemas e Informática, con experiencia práctica en el desarrollo de software y en la creación de soluciones digitales para entidades públicas y privadas.
+    <section id="SobreMi" class="about-showcase">
+        <div class="about-showcase-inner">
+            <header class="about-showcase-intro">
+                <p class="about-eyebrow">Sobre mí · Desarrollo de software</p>
+                <h2 class="about-showcase-title">Tecnología con propósito.<br>Soluciones que simplifican.</h2>
+                <p class="about-showcase-copy">
+                    Egresado de Ingeniería de Sistemas e Informática, con experiencia creando soluciones digitales para entidades de los sectores público y privado.
                 </p>
-                <hr class="my-4 text-slate-200">
-                
-                <p class="text-slate-200 fondo-text2">
-                    <svg class="inline-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4m-3-7-2 6"/></svg>
-                    Desarrollo sistemas web con PHP, JavaScript, Java, Spring Boot y bases de datos SQL, orientados a resolver necesidades reales. También tengo experiencia integrando APIs de entidades públicas como SUNAT y RENIEC.
-                </p>
-    
-                <p class="text-slate-200 fondo-text2">
-                    <svg class="inline-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 18h6m-5 3h4m-5-6a7 7 0 1 1 6 0c-.8.5-1 1.2-1 2h-4c0-.8-.2-1.5-1-2Z"/></svg>
-                    Cuento con experiencia en el análisis de requerimientos, diseño de interfaces, implementación y soporte de aplicaciones.
-                </p>
-    
-                <p class="text-slate-200 fondo-text2">
-                    <svg class="inline-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4m-3-9 2-2-2-2m6 4-2-2 2-2"/></svg>
-                    Me caracterizo por la comunicación asertiva, responsabilidad, trabajo en equipo, adaptación al cambio y aprendizaje continuo.
-                </p>
-            </div>
-            
-            <div class="image-container">
-                <img src="public/img/imagenes/fondo-sobre.jpg" alt="Imagen de ejemplo">
+            </header>
+            <div class="about-value-grid">
+                <article class="about-value-card">
+                    <span class="about-card-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v2m10 8h-2M4 12H2m10 10v-2"/></svg>
+                    </span>
+                    <h3>Desarrollo integral</h3>
+                    <p>Creo sistemas con PHP, JavaScript, Java, Spring Boot y SQL, e integro servicios como SUNAT y RENIEC.</p>
+                </article>
+                <article class="about-value-card">
+                    <span class="about-card-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12a8 8 0 1 1 2.35 5.65"/><path d="M4 17v-5h5m3-5v5l3 2"/></svg>
+                    </span>
+                    <h3>De la idea a la solución</h3>
+                    <p>Participo en el análisis de requerimientos, diseño de interfaces, implementación y soporte de aplicaciones.</p>
+                </article>
+                <article class="about-value-card">
+                    <span class="about-card-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 20 6v5c0 5-3.4 8.2-8 10-4.6-1.8-8-5-8-10V6l8-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+                    </span>
+                    <h3>Colaboración y mejora continua</h3>
+                    <p>Aporto responsabilidad, comunicación asertiva y trabajo en equipo, con disposición para adaptarme y aprender.</p>
+                </article>
             </div>
         </div>
     </section>
@@ -144,7 +148,8 @@
             </div>
             <ol class="project-list">
                 <li class="project-item" id="chiclayo-reporta-project">
-                    <div class="project-icon" aria-hidden="true">
+                    <div class="project-icon">
+                        <span class="project-sector-badge">Público</span>
                         <img src="public/img/sistemas/covers/chiclayo-reporta.svg" alt="Ilustración de una ciudad y un reporte ciudadano" loading="lazy">
                     </div>
                     <div class="project-content">
@@ -185,7 +190,8 @@
                     </div>
                 </li>
                 <li class="project-item">
-                    <div class="project-icon" aria-hidden="true">
+                    <div class="project-icon">
+                        <span class="project-sector-badge">Público</span>
                         <img src="public/img/sistemas/covers/inspecciones.svg" alt="Ilustración de un inspector con equipo de seguridad" loading="lazy">
                     </div>
                     <div class="project-content">
@@ -199,7 +205,8 @@
                     </div>
                 </li>
                 <li class="project-item">
-                    <div class="project-icon" aria-hidden="true">
+                    <div class="project-icon">
+                        <span class="project-sector-badge">Público</span>
                         <img src="public/img/sistemas/covers/ciudadanos.svg" alt="Ilustración de ciudadanos frente a un edificio institucional" loading="lazy">
                     </div>
                     <div class="project-content">
@@ -213,7 +220,8 @@
                     </div>
                 </li>
                 <li class="project-item">
-                    <div class="project-icon" aria-hidden="true">
+                    <div class="project-icon">
+                        <span class="project-sector-badge">Público</span>
                         <img src="public/img/sistemas/covers/soporte.svg" alt="Ilustración de soporte técnico con auriculares y una computadora" loading="lazy">
                     </div>
                     <div class="project-content">
@@ -227,7 +235,8 @@
                     </div>
                 </li>
                 <li class="project-item" id="dimac-project">
-                    <div class="project-icon" aria-hidden="true">
+                    <div class="project-icon">
+                        <span class="project-sector-badge">Público</span>
                         <img src="public/img/sistemas/covers/dimac.svg" alt="Ilustración de mascotas: dos perros y un gato" loading="lazy">
                     </div>
                     <div class="project-content">
@@ -286,7 +295,8 @@
                     </div>
                 </li>
                 <li class="project-item" id="omaped-project">
-                    <div class="project-icon" aria-hidden="true">
+                    <div class="project-icon">
+                        <span class="project-sector-badge">Público</span>
                         <img src="public/img/sistemas/covers/omaped.svg" alt="Ilustración sobre accesibilidad e inclusión" loading="lazy">
                     </div>
                     <div class="project-content">
@@ -327,7 +337,8 @@
                     </div>
                 </li>
                 <li class="project-item" id="patrimonio-project">
-                    <div class="project-icon" aria-hidden="true">
+                    <div class="project-icon">
+                        <span class="project-sector-badge">Público</span>
                         <img src="public/img/sistemas/covers/patrimonio.svg" alt="Ilustración de un edificio institucional y patrimonio público" loading="lazy">
                     </div>
                     <div class="project-content">
@@ -374,7 +385,8 @@
                     </div>
                 </li>
                 <li class="project-item">
-                    <div class="project-icon" aria-hidden="true">
+                    <div class="project-icon">
+                        <span class="project-sector-badge">Público</span>
                         <img src="public/img/sistemas/covers/parques.svg" alt="Ilustración de un parque verde con árboles y flores" loading="lazy">
                     </div>
                     <div class="project-content">
@@ -573,42 +585,42 @@
         <svg class="inline-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m6 14 6-6 6 6"/></svg>
     </button>
     <footer class="footer portfolio-footer">
-    <div class="container">
-        <div class="footer-grid">
-            <div class="footer-column footer-about">
-                <h5>Sobre Mí</h5>
-                <p>Edgar Torres, egresado de Ingeniería de Sistemas e Informática y desarrollador de soluciones web y móviles para optimizar procesos institucionales y ciudadanos.</p>
-            </div>
-            <nav class="footer-column footer-navigation" aria-label="Enlaces del pie de página">
-                <h5>Enlaces</h5>
-                <ul class="footer-links">
-                    <li><a href="#about">Inicio</a></li>
-                    <li><a href="#SobreMi">Sobre mí</a></li>
-                    <li><a href="#projects">Proyectos</a></li>
-                    <li><a href="#skills">Habilidades</a></li>
-                    <li><a href="#contact">Contáctame</a></li>
-                </ul>
-            </nav>
-            <div class="footer-column footer-social">
-                <h5>Conéctate conmigo</h5>
-                <div class="footer-social-links">
-                    <a class="footer-social-link" href="https://facebook.com/profile.php?id=100068788826153" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
-                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.7V3.9c-.3 0-1.4-.1-2.6-.1-2.6 0-4.3 1.6-4.3 4.5V10H7v3h2.9v8h3.6Z"/></svg>
-                    </a>
-                    <a class="footer-social-link" href="https://www.linkedin.com/in/edgar-junior-torres-chafloque-005899251/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
-                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.2 7.8a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM3.5 9.3h3.4V21H3.5V9.3Zm5.5 0h3.3v1.6h.1c.5-.9 1.6-2 3.4-2 3.6 0 4.2 2.3 4.2 5.2V21h-3.4v-6.1c0-1.5 0-3.4-2.1-3.4s-2.4 1.6-2.4 3.3V21H9V9.3Z"/></svg>
-                    </a>
-                    <a class="footer-social-link" href="https://github.com/EDGARJTORRES" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0c-2.4-1.6-3.5-1.3-3.5-1.3a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
-                    </a>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column footer-about">
+                    <h5>Sobre Mí</h5>
+                    <p>Edgar Torres, egresado de Ingeniería de Sistemas e Informática y desarrollador de soluciones web y móviles para optimizar procesos institucionales y ciudadanos.</p>
+                </div>
+                <nav class="footer-column footer-navigation" aria-label="Enlaces del pie de página">
+                    <h5>Enlaces</h5>
+                    <ul class="footer-links">
+                        <li><a href="#about">Inicio</a></li>
+                        <li><a href="#SobreMi">Sobre mí</a></li>
+                        <li><a href="#projects">Proyectos</a></li>
+                        <li><a href="#skills">Habilidades</a></li>
+                        <li><a href="#contact">Contáctame</a></li>
+                    </ul>
+                </nav>
+                <div class="footer-column footer-social">
+                    <h5>Conéctate conmigo</h5>
+                    <div class="footer-social-links">
+                        <a class="footer-social-link" href="https://facebook.com/profile.php?id=100068788826153" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.7V3.9c-.3 0-1.4-.1-2.6-.1-2.6 0-4.3 1.6-4.3 4.5V10H7v3h2.9v8h3.6Z"/></svg>
+                        </a>
+                        <a class="footer-social-link" href="https://www.linkedin.com/in/edgar-junior-torres-chafloque-005899251/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.2 7.8a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM3.5 9.3h3.4V21H3.5V9.3Zm5.5 0h3.3v1.6h.1c.5-.9 1.6-2 3.4-2 3.6 0 4.2 2.3 4.2 5.2V21h-3.4v-6.1c0-1.5 0-3.4-2.1-3.4s-2.4 1.6-2.4 3.3V21H9V9.3Z"/></svg>
+                        </a>
+                        <a class="footer-social-link" href="https://github.com/EDGARJTORRES" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0c-2.4-1.6-3.5-1.3-3.5-1.3a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+                        </a>
+                    </div>
                 </div>
             </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Edgar Torres Chafloque - Todos los derechos reservados</p>
+            </div>
         </div>
-        <div class="footer-bottom">
-            <p>&copy; 2025 Edgar Torres Chafloque - Todos los derechos reservados</p>
-        </div>
-    </div>
-</footer>
+    </footer>
 </body>
     <script src="public/JS/inicio.js"></script>
    <script src="public/JS/index.js"></script>
