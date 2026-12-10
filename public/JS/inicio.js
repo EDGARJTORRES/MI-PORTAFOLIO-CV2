@@ -149,23 +149,33 @@ function cambiarEstilos(color) {
         button.style.backgroundColor =color;
     }
     let logo = document.getElementById("cambio-logo"); 
+    let footerLogo = document.getElementById("footer-cambio-logo");
+    let logoSrc;
     if (logo) {
         switch (color) {
             case "rgb(99, 6, 6)": 
                 logo.src = "public/img/imagenes/logoparafondonegro-removebg-preview.png";
+                logoSrc = "public/img/imagenes/logoparafondonegro-removebg-preview.png";
                 break;
             case "rgb(16, 228, 217)": 
                 logo.src = "public/img/imagenes/log2-removebg-preview.png";
+                logoSrc = "public/img/imagenes/log2-removebg-preview.png";
                 break;
             case "rgb(7, 75, 7)": 
                 logo.src = "public/img/imagenes/log4-removebg-preview.png";
+                logoSrc = "public/img/imagenes/log4-removebg-preview.png";
                 break;
             case "rgb(255, 60, 0)": 
                 logo.src = "public/img/imagenes/logo3-removebg-preview.png";
+                logoSrc = "public/img/imagenes/logo3-removebg-preview.png";
                 break;
             default:
                 logo.src = "public/img/imagenes/logoparafondonegro-removebg-preview.png"; // Logo por defecto
+                logoSrc = "public/img/imagenes/logoparafondonegro-removebg-preview.png";
         }
+    }
+    if (footerLogo && logoSrc) {
+        footerLogo.src = logoSrc;
     }
     // cambia el color del boton de regreso al menu
     let backToTopBtn = document.querySelector("#backToTopBtn");
