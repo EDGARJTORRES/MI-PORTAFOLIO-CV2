@@ -2769,7 +2769,8 @@ body.theme-light .project-lightbox-next:focus-visible {
 #projects .display-3,
 #skills .display-3,
 #Mockup .display-3,
-#contact .display-3 {
+#contact .display-3,
+#experience .experience-intro .display-3 {
   font-size: clamp(2.35rem, 4vw, 3.25rem);
   line-height: 1.12;
 }
@@ -2986,62 +2987,116 @@ body.theme-light .project-lightbox-next:focus-visible {
 
 #experience {
   padding: 5rem 0;
-  background:
-    linear-gradient(180deg, rgba(10, 13, 18, 0.82), rgba(14, 19, 25, 0.96)),
-    radial-gradient(circle at 20% 20%, color-mix(in srgb, var(--color-tema) 12%, transparent), transparent 32%);
+  background: transparent;
 }
 
 #experience .experience-grid {
   max-width: 1160px;
   margin: 0 auto;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1rem;
+  position: relative;
 }
 
 #experience .experience-card {
-  min-height: 210px;
-  padding: 1.35rem;
-  border: 1px solid rgba(148, 163, 184, 0.14);
-  border-radius: 18px;
-  background: linear-gradient(145deg, rgba(27, 35, 46, 0.96), rgba(16, 21, 29, 0.96));
-  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.18);
-  transition: transform 0.22s ease, border-color 0.22s ease;
-}
-
-#experience .experience-card:hover {
-  transform: translateY(-4px);
-  border-color: color-mix(in srgb, var(--color-tema) 42%, rgba(148, 163, 184, 0.2));
+  position: relative;
+  display: grid;
+  grid-template-columns: 170px 24px minmax(0, 1fr);
+  align-items: start;
+  gap: 1.25rem;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
 }
 
 #experience .experience-date {
   display: inline-block;
-  margin-bottom: 0.75rem;
+  margin: 0;
   color: var(--color-tema-texto);
-  font-size: 0.72rem;
+  font-size: 0.78rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
 }
 
 #experience .experience-card h3 {
-  margin: 0 0 0.55rem;
-  color: #f4f7fb;
-  font-size: 1.05rem;
-  line-height: 1.35;
+  margin: 0 0 0.35rem;
+  color: var(--primary-text);
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+  line-height: 1.2;
 }
 
 #experience .experience-card p {
   margin: 0;
-  color: #aeb8c6;
-  font-size: 0.92rem;
-  line-height: 1.65;
+  color: var(--secondary-text);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+#experience .experience-intro {
+  max-width: 1160px;
+  margin: 0 auto 1.5rem;
+}
+
+#experience .experience-intro .display-3 {
+  margin: 0 0 1rem;
+  color: var(--primary-text);
+  font-size: clamp(2.35rem, 4vw, 3.25rem);
+  font-weight: 750;
+  letter-spacing: 0.025em;
+  line-height: 1.12;
 }
 
 #experience .experience-card-profile {
-  background:
-    radial-gradient(ellipse at 100% 0, color-mix(in srgb, var(--color-tema) 12%, transparent), transparent 45%),
-    linear-gradient(145deg, rgba(27, 35, 46, 0.96), rgba(16, 21, 29, 0.96));
+  grid-column: auto;
+  min-height: 0;
+  padding: 0;
+}
+
+#experience .experience-company {
+  margin: 0 0 1rem !important;
+  color: var(--color-tema);
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+#experience .experience-description {
+  max-width: 105ch;
+  line-height: 1.8;
+}
+
+#experience .experience-grid::before {
+  position: absolute;
+  top: 0.35rem;
+  left: 194px;
+  width: 1px;
+  height: calc(100% - 0.35rem);
+  background: linear-gradient(180deg, var(--color-tema-claro), rgba(148, 163, 184, 0.18));
+  content: "";
+}
+
+#experience .experience-period {
+  grid-column: 1;
+  padding-top: 0.15rem;
+  text-align: right;
+}
+
+#experience .experience-marker {
+  position: absolute;
+  top: 0.25rem;
+  left: 187px;
+  width: 15px;
+  height: 15px;
+  border: 3px solid var(--color-tema-claro);
+  border-radius: 50%;
+  background: var(--page-background);
+  box-shadow: 0 0 0 6px color-mix(in srgb, var(--color-tema-claro) 12%, transparent);
+  z-index: 1;
+}
+
+#experience .experience-details {
+  grid-column: 3;
+  padding-bottom: 1rem;
 }
 
 #experience .experience-tags {
@@ -3061,8 +3116,16 @@ body.theme-light .project-lightbox-next:focus-visible {
 }
 
 @media (max-width: 900px) {
-  #experience .experience-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  #experience .experience-card {
+    grid-template-columns: 130px 20px minmax(0, 1fr);
+  }
+
+  #experience .experience-grid::before {
+    left: 149px;
+  }
+
+  #experience .experience-marker {
+    left: 142px;
   }
 }
 
@@ -3071,12 +3134,33 @@ body.theme-light .project-lightbox-next:focus-visible {
     padding: 3.5rem 0;
   }
 
-  #experience .experience-grid {
-    grid-template-columns: 1fr;
+  #experience .experience-card {
+    grid-template-columns: 18px minmax(0, 1fr);
+    column-gap: 0.85rem;
   }
 
-  #experience .experience-card {
-    min-height: 0;
+  #experience .experience-grid::before {
+    left: 7px;
+  }
+
+  #experience .experience-marker {
+    left: 0;
+  }
+
+  #experience .experience-period {
+    grid-column: 2;
+    grid-row: 1;
+    padding: 0;
+    text-align: left;
+  }
+
+  #experience .experience-details {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  #experience .experience-description {
+    font-size: 0.95rem;
   }
 }
 
@@ -5370,14 +5454,14 @@ body:not(.theme-light) .navbar-custom:not(.transparent) {
 
 body.theme-light #SobreMi.about-showcase {
   padding: clamp(4.5rem, 7vw, 6rem) clamp(1.25rem, 6.3vw, 5.5rem) !important;
-  background: #f5f7fb !important;
+  background: #ffffff !important;
   color: #111827;
 }
 
 body:not(.theme-light) #SobreMi.about-showcase {
   padding: clamp(4.5rem, 7vw, 6rem) clamp(1.25rem, 6.3vw, 5.5rem) !important;
-  background: #090909 !important;
-  color: #f8fafc;
+  background: #ffffff !important;
+  color: #111827;
 }
 
 #SobreMi.about-showcase::before {
@@ -5475,23 +5559,23 @@ body:not(.theme-light) #SobreMi.about-showcase {
 
 body:not(.theme-light) .about-showcase-title,
 body:not(.theme-light) .about-value-card h3 {
-  color: #f8fafc;
+  color: #111827;
 }
 
 body:not(.theme-light) .about-showcase-copy,
 body:not(.theme-light) .about-value-card p {
-  color: #a7b0bf;
+  color: #647084;
 }
 
 body:not(.theme-light) .about-value-card {
-  border-color: rgba(255, 255, 255, 0.08);
-  background: #14171c;
-  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.22);
+  border-color: rgba(15, 23, 42, 0.035);
+  background: #ffffff;
+  box-shadow: 0 14px 36px rgba(15, 23, 42, 0.07);
 }
 
 body:not(.theme-light) .about-card-icon {
-  background: #20242b;
-  color: #f8fafc;
+  background: #f1f3f6;
+  color: #111827;
 }
 
 @media (max-width: 900px) {

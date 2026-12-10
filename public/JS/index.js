@@ -24,6 +24,8 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
     reveal.reveal("#projects .project-intro", sectionReveal);
+    reveal.reveal("#experience .experience-intro", sectionReveal);
+    reveal.reveal("#experience .experience-card", sectionReveal);
     reveal.reveal("#projects .project-item", {
         ...sectionReveal,
         interval: 100
