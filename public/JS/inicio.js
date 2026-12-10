@@ -1,5 +1,10 @@
 
 document.addEventListener('DOMContentLoaded', function () {
+    const yearElement = document.getElementById('anio');
+    if (yearElement) {
+        yearElement.textContent = new Date().getFullYear();
+    }
+
     const navbar = document.querySelector('.navbar-custom');
     const navbarCollapse = document.querySelector('.navbar-collapse');
     const navbarToggle = document.getElementById('navbarToggle');
@@ -335,6 +340,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 document.addEventListener("DOMContentLoaded", function () {
     const contactForm = document.getElementById("whatsapp-contact-form");
+    const formStatus = document.getElementById("contact-form-status");
 
     if (!contactForm) {
         return;
@@ -359,7 +365,16 @@ document.addEventListener("DOMContentLoaded", function () {
         ].join("\n");
 
         const whatsappUrl = `https://wa.me/51981902522?text=${encodeURIComponent(text)}`;
-        window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+        const whatsappWindow = window.open(whatsappUrl, "_blank");
+
+        if (whatsappWindow) {
+            whatsappWindow.opener = null;
+            formStatus.textContent = "WhatsApp se abrió con tu mensaje. Envíalo allí para completar el contacto; te responderé en menos de 24 horas.";
+            formStatus.hidden = false;
+            return;
+        }
+
+        window.location.assign(whatsappUrl);
     });
 });
 

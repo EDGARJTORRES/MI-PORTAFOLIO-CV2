@@ -76,13 +76,13 @@
             <source src="public/video/4496268-hd_1920_1080_25fps.mp4" type="video/mp4">
         </video>
         <div class="container">
-            <div class="grid grid-cols-12">
-            <div class="col-span-12 md:col-span-10 lg:col-span-7 portada">
+            <div class="hero-grid">
+                <div class="portada">
                     <span class="hero-eyebrow text-slate-200">Analista Programador</span>
                     <h1 class="display-4"><span class="hero-title-lead">Soluciones digitales que</span>
                         <span class="texto-cambiable typing-text" data-phrases="optimizan procesos|mejoran servicios|conectan personas" aria-label="optimizan procesos">optimizan procesos</span>
                     </h1>
-                    <p class="small-text">Desarrollador de software con más de un año de experiencia creando y manteniendo sistemas web y aplicaciones móviles para la gestión pública, enfocados en optimizar procesos y mejorar la atención ciudadana.</p>
+                    <p class="small-text">Hola, soy Edgar Torres, desarrollador de software. Convierto ideas en sistemas web y aplicaciones móviles que la gente realmente disfruta usar.</p>
                     <div class="hero-actions">
                         <a class="hero-button hero-button-primary" href="public/pdf/cv-edgar_completo.pdf" download="CV_EDGAR_TORRES.pdf">
                             <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none">
@@ -98,7 +98,10 @@
                         </a>
                     </div>
                 </div>
-             </div>
+                <div class="hero-mockup" aria-label="Ejemplo de diseño responsivo">
+                    <img src="public/img/sistemas/covers/mockup.png" alt="Mockup de personalización de productos visto en un teléfono móvil">
+                </div>
+            </div>
         </div>
         <div class="shape-01"></div>
         <br>
@@ -154,7 +157,11 @@
                     <div class="experience-details">
                         <h3>Analista Programador</h3>
                         <p class="experience-company">Municipalidad Provincial de Chiclayo</p>
-                        <p class="experience-description">Responsable del análisis, diseño y desarrollo de sistemas informáticos y aplicaciones web desde cero, participando en la identificación de requerimientos, diseño de interfaces, desarrollo de funcionalidades frontend y backend, diseño y gestión de bases de datos, integración de APIs y servicios, pruebas y puesta en funcionamiento de los sistemas. Asimismo, participé en el desarrollo y mejora de aplicaciones móviles, brindando soporte y mantenimiento a las soluciones implementadas para optimizar los procesos administrativos y operativos de la institución.</p>
+                        <ul class="experience-bullets">
+                            <li>Desarrollé sistemas informáticos y aplicaciones web desde cero, desde el análisis de requerimientos hasta la puesta en producción.</li>
+                            <li>Diseñé interfaces, funcionalidades frontend y backend, bases de datos e integración de APIs y servicios.</li>
+                            <li>Desarrollé y mejoré aplicaciones móviles, brindando soporte y mantenimiento para optimizar los procesos administrativos y operativos de la institución.</li>
+                        </ul>
                     </div>
                 </article>
             </div>
@@ -181,7 +188,7 @@
                             <span class="project-status">2026</span>
                         </div>
                         <h5 class="project-title">Aplicativo Móvil Chiclayo Reporta</h5>
-                        <p class="project-description">Desarrollo y mejora de funcionalidades para el registro y seguimiento de incidencias ciudadanas.</p>
+                        <p class="project-description">Facilita que los vecinos reporten incidencias desde el celular y consulten su seguimiento; participé en el desarrollo y mejora de estas funcionalidades.</p>
                         <div class="project-tech"><span>Flutter</span><span>Dart</span></div>
                         <div class="project-actions">
                             <button class="project-gallery-open" type="button" aria-label="Ver imágenes del aplicativo Chiclayo Reporta">
@@ -190,7 +197,7 @@
                             </button>
                             <a class="project-link" href="https://play.google.com/store/search?q=chiclayo%20reporta&c=apps&hl=es_PE" target="_blank" rel="noopener noreferrer" aria-label="Abrir Chiclayo Reporta en Google Play">
                                 <svg class="inline-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14 4h6v6m-1-5-9 9"/><path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>
-                                Ver en Play Store
+                                Ver proyecto
                             </a>
                         </div>
                         <div class="project-gallery" aria-label="Capturas del aplicativo móvil Chiclayo Reporta">
@@ -223,12 +230,12 @@
                             <span class="project-status">2026</span>
                         </div>
                         <h5 class="project-title">Sistema Inf. de Gestión de Inspecciones Técnicas de Seguridad</h5>
-                        <p class="project-description">Programación y seguimiento de inspecciones técnicas de seguridad.</p>
+                        <p class="project-description">Centraliza la programación y el seguimiento de inspecciones técnicas de seguridad para que el personal organice las evaluaciones y consulte su avance.</p>
                         <div class="project-tech"><span>JavaScript</span><span>PHP</span><span>PostgreSQL</span><span>HTML</span><span>CSS</span></div>
                         <div class="project-actions">
                             <a class="project-link" href="https://www.munichiclayo.gob.pe/sisGitse/" target="_blank" rel="noopener noreferrer" aria-label="Abrir el Sistema de Inspecciones Técnicas de Seguridad">
                                 <svg class="inline-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14 4h6v6m-1-5-9 9"/><path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>
-                                Ver sistema
+                                Ver proyecto
                             </a>
                         </div>
                     </div>
@@ -244,12 +251,12 @@
                             <span class="project-status">2026</span>
                         </div>
                         <h5 class="project-title">Sistema Inf. de Registro de Ciudadanos y Empresas</h5>
-                        <p class="project-description">Registro y administración de ciudadanos y empresas.</p>
+                        <p class="project-description">Reúne los datos de ciudadanos y empresas en un registro digital, facilitando su consulta y administración.</p>
                         <div class="project-tech"><span>JavaScript</span><span>PHP</span><span>PostgreSQL</span><span>HTML</span><span>CSS</span></div>
                         <div class="project-actions">
                             <a class="project-link" href="https://www.munichiclayo.gob.pe/REGISTROS_SGD/" target="_blank" rel="noopener noreferrer" aria-label="Abrir el Sistema de Registro de Ciudadanos y Empresas">
                                 <svg class="inline-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14 4h6v6m-1-5-9 9"/><path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>
-                                Ver sistema
+                                Ver proyecto
                             </a>
                         </div>
                     </div>
@@ -265,12 +272,12 @@
                             <span class="project-status">2026</span>
                         </div>
                         <h5 class="project-title">Sistema Integral de Soporte Técnico</h5>
-                        <p class="project-description">Registro y atención de solicitudes de soporte técnico.</p>
+                        <p class="project-description">Organiza las solicitudes de soporte técnico y permite dar seguimiento a cada una durante su atención.</p>
                         <div class="project-tech"><span>JavaScript</span><span>PHP</span><span>PostgreSQL</span><span>HTML</span><span>CSS</span></div>
                         <div class="project-actions">
                             <a class="project-link" href="https://www.munichiclayo.gob.pe/sisSoporteTecnico/" target="_blank" rel="noopener noreferrer" aria-label="Abrir el Sistema de Soporte Técnico">
                                 <svg class="inline-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14 4h6v6m-1-5-9 9"/><path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>
-                                Ver sistema
+                                Ver proyecto
                             </a>
                         </div>
                     </div>
@@ -286,7 +293,7 @@
                             <span class="project-status project-status-old">2025</span>
                         </div>
                         <h5 class="project-title">Sistema Inf. de Gestión de Animales de Compañía</h5>
-                        <p class="project-description">Registro y gestión de animales de compañía, carnets y antecedentes, integrado con la API de RENIEC.</p>
+                        <p class="project-description">Centraliza los datos de animales de compañía, propietarios, carnés y antecedentes; integra RENIEC para consultar la identidad de los ciudadanos.</p>
                         <div class="project-tech"><span>JavaScript</span><span>PHP</span><span>PostgreSQL</span><span>HTML</span><span>CSS</span></div>
                         <div class="project-actions">
                             <button class="project-gallery-open" type="button" aria-label="Ver imágenes del Sistema DIMAC">
@@ -295,7 +302,7 @@
                             </button>
                             <a class="project-link" href="https://www.munichiclayo.gob.pe/CarnetDimac/" target="_blank" rel="noopener noreferrer" aria-label="Abrir el sistema DIMAC">
                                 <svg class="inline-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14 4h6v6m-1-5-9 9"/><path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>
-                                Ver sistema
+                                Ver proyecto
                             </a>
                         </div>
                         <div class="project-gallery" aria-label="Capturas del Sistema DIMAC">
@@ -346,7 +353,7 @@
                             <span class="project-status project-status-old">2025</span>
                         </div>
                         <h5 class="project-title">Sistema Inf. de Gestión OMAPED</h5>
-                        <p class="project-description">Sistema integral para gestionar solicitantes, atenciones y reportes relacionados con personas con discapacidad de la OMAPED,integrado con la API de RENIEC.</p>
+                        <p class="project-description">Apoya la atención de personas con discapacidad al reunir solicitudes, atenciones y reportes de OMAPED, con consulta de identidad mediante RENIEC.</p>
                         <div class="project-tech"><span>JavaScript</span><span>Flutter</span><span>PostgreSQL</span></div>
                         <div class="project-actions">
                             <button class="project-gallery-open" type="button" aria-label="Ver imágenes del Sistema OMAPED">
@@ -355,7 +362,7 @@
                             </button>
                             <a class="project-link" href="https://www.munichiclayo.gob.pe/sisOmaped/" target="_blank" rel="noopener noreferrer" aria-label="Abrir el sistema OMAPED">
                                 <svg class="inline-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14 4h6v6m-1-5-9 9"/><path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>
-                                Ver sistema
+                                Ver proyecto
                             </a>
                         </div>
                         <div class="project-gallery" aria-label="Capturas del Sistema Informático OMAPED">
@@ -388,12 +395,12 @@
                             <span class="project-status project-status-old">2025</span>
                         </div>
                         <h5 class="project-title">Sistema Inf. de Control de Parques y Jardines</h5>
-                        <p class="project-description">Registro y seguimiento de parques y jardines mediante mapas.</p>
+                        <p class="project-description">Permite ubicar parques y jardines en mapas y consultar su registro y seguimiento desde una vista geográfica.</p>
                         <div class="project-tech"><span>JavaScript</span><span>PHP</span><span>PostgreSQL</span><span>HTML</span><span>CSS</span></div>
                         <div class="project-actions">
                             <a class="project-link" href="https://www.munichiclayo.gob.pe/sigpar/" target="_blank" rel="noopener noreferrer" aria-label="Abrir el Sistema de Control de Parques y Jardines">
                                 <svg class="inline-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14 4h6v6m-1-5-9 9"/><path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>
-                                Ver sistema
+                                Ver proyecto
                             </a>
                         </div>
                     </div>
@@ -409,7 +416,7 @@
                             <span class="project-status project-status-old">2025</span>
                         </div>
                         <h5 class="project-title">Sistema Inf. de Control de Bienes Patrimoniales</h5>
-                        <p class="project-description">Control y administración de bienes patrimoniales.</p>
+                        <p class="project-description">Facilita el control de bienes patrimoniales con inventario, asignaciones e historial, además de reportes para su consulta administrativa.</p>
                         <div class="project-tech"><span>JavaScript</span><span>PHP</span><span>PostgreSQL</span><span>HTML</span><span>CSS</span></div>
                         <div class="project-actions">
                             <button class="project-gallery-open" type="button" aria-label="Ver imágenes del Sistema de Bienes Patrimoniales">
@@ -418,7 +425,7 @@
                             </button>
                             <a class="project-link" href="https://www.munichiclayo.gob.pe/sisPatrimonio/" target="_blank" rel="noopener noreferrer" aria-label="Abrir el sistema de Bienes Patrimoniales">
                                 <svg class="inline-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14 4h6v6m-1-5-9 9"/><path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>
-                                Ver sistema
+                                Ver proyecto
                             </a>
                         </div>
                         <div class="project-gallery" aria-label="Capturas del Sistema de Bienes Patrimoniales">
@@ -461,29 +468,29 @@
             <ol class="flex list-none flex-col p-0">
                 <li class="flex flex-wrap items-baseline gap-x-4 gap-y-2 border-b border-slate-700 py-5">
                     <span class="skill-category-icon" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M10 5h4M11 19h2"/></svg>
-                    </span>
-                    <h3 class="text-sm font-bold uppercase tracking-wider sm:w-48 sm:shrink-0">Desarrollo móvil</h3>
-                    <p class="ml-auto flex w-full flex-wrap items-baseline gap-x-3 gap-y-1 pl-12 text-lg sm:w-auto sm:pl-0">
-                        <span>Flutter</span><span class="text-slate-500" aria-hidden="true">/</span><span>Dart</span>
-                    </p>
-                </li>
-                <li class="flex flex-wrap items-baseline gap-x-4 gap-y-2 border-b border-slate-700 py-5">
-                    <span class="skill-category-icon" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 3 7l9 4 9-4-9-4Z"/><path d="m3 12 9 4 9-4M3 17l9 4 9-4"/></svg>
-                    </span>
-                    <h3 class="text-sm font-bold uppercase tracking-wider sm:w-48 sm:shrink-0">Frameworks CSS</h3>
-                    <p class="ml-auto flex w-full flex-wrap items-baseline gap-x-3 gap-y-1 pl-12 text-lg sm:w-auto sm:pl-0">
-                        <span>Bootstrap</span><span class="text-slate-500" aria-hidden="true">/</span><span>Tailwind CSS</span>
-                    </p>
-                </li>
-                <li class="flex flex-wrap items-baseline gap-x-4 gap-y-2 border-b border-slate-700 py-5">
-                    <span class="skill-category-icon" aria-hidden="true">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg>
                     </span>
                     <h3 class="text-sm font-bold uppercase tracking-wider sm:w-48 sm:shrink-0">Lenguajes</h3>
                     <p class="ml-auto flex w-full flex-wrap items-baseline gap-x-3 gap-y-1 pl-12 text-lg sm:w-auto sm:pl-0">
                         <span>JavaScript</span><span class="text-slate-500" aria-hidden="true">/</span><span>TypeScript</span><span class="text-slate-500" aria-hidden="true">/</span><span>Java</span><span class="text-slate-500" aria-hidden="true">/</span><span>PHP</span><span class="text-slate-500" aria-hidden="true">/</span><span>Python</span>
+                    </p>
+                </li>
+                <li class="flex flex-wrap items-baseline gap-x-4 gap-y-2 border-b border-slate-700 py-5">
+                    <span class="skill-category-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 9v11M12 14l2-2 3 3"/></svg>
+                    </span>
+                    <h3 class="text-sm font-bold uppercase tracking-wider sm:w-48 sm:shrink-0">Frontend</h3>
+                    <p class="ml-auto flex w-full flex-wrap items-baseline gap-x-3 gap-y-1 pl-12 text-lg sm:w-auto sm:pl-0">
+                        <span>React</span><span class="text-slate-500" aria-hidden="true">/</span><span>Next.js</span><span class="text-slate-500" aria-hidden="true">/</span><span>Bootstrap</span><span class="text-slate-500" aria-hidden="true">/</span><span>Tailwind CSS</span>
+                    </p>
+                </li>
+                <li class="flex flex-wrap items-baseline gap-x-4 gap-y-2 border-b border-slate-700 py-5">
+                    <span class="skill-category-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><path d="M10 6.5h4M17.5 10v4M6.5 10v4M10 17.5h4"/></svg>
+                    </span>
+                    <h3 class="text-sm font-bold uppercase tracking-wider sm:w-48 sm:shrink-0">Backend</h3>
+                    <p class="ml-auto flex w-full flex-wrap items-baseline gap-x-3 gap-y-1 pl-12 text-lg sm:w-auto sm:pl-0">
+                        <span>Spring Boot</span>
                     </p>
                 </li>
                 <li class="flex flex-wrap items-baseline gap-x-4 gap-y-2 border-b border-slate-700 py-5">
@@ -497,38 +504,38 @@
                 </li>
                 <li class="flex flex-wrap items-baseline gap-x-4 gap-y-2 border-b border-slate-700 py-5">
                     <span class="skill-category-icon" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 9v11M12 14l2-2 3 3"/></svg>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M10 5h4M11 19h2"/></svg>
                     </span>
-                    <h3 class="text-sm font-bold uppercase tracking-wider sm:w-48 sm:shrink-0">Frameworks frontend</h3>
+                    <h3 class="text-sm font-bold uppercase tracking-wider sm:w-48 sm:shrink-0">Desarrollo móvil</h3>
                     <p class="ml-auto flex w-full flex-wrap items-baseline gap-x-3 gap-y-1 pl-12 text-lg sm:w-auto sm:pl-0">
-                        <span>React</span><span class="text-slate-500" aria-hidden="true">/</span><span>Next.js</span>
+                        <span>Flutter</span><span class="text-slate-500" aria-hidden="true">/</span><span>Dart</span>
                     </p>
                 </li>
                 <li class="flex flex-wrap items-baseline gap-x-4 gap-y-2 border-b border-slate-700 py-5">
                     <span class="skill-category-icon" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><path d="M10 6.5h4M17.5 10v4M6.5 10v4M10 17.5h4"/></svg>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14.7 6.3a5 5 0 0 0-6.4 6.4L3 18l3 3 5.3-5.3a5 5 0 0 0 6.4-6.4l-3 3-3-3 3-3Z"/></svg>
                     </span>
-                    <h3 class="text-sm font-bold uppercase tracking-wider sm:w-48 sm:shrink-0">Framework backend</h3>
+                    <h3 class="text-sm font-bold uppercase tracking-wider sm:w-48 sm:shrink-0">Herramientas</h3>
                     <p class="ml-auto flex w-full flex-wrap items-baseline gap-x-3 gap-y-1 pl-12 text-lg sm:w-auto sm:pl-0">
-                        <span>Spring Boot</span>
+                        <span>Git</span><span class="text-slate-500" aria-hidden="true">/</span><span>GitHub</span><span class="text-slate-500" aria-hidden="true">/</span><span>Jira</span><span class="text-slate-500" aria-hidden="true">/</span><span>Postman</span>
                     </p>
                 </li>
                 <li class="flex flex-wrap items-baseline gap-x-4 gap-y-2 border-b border-slate-700 py-5">
                     <span class="skill-category-icon" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8.5"/><path d="M12 1.5v2M12 20.5v2M1.5 12h2M20.5 12h2M4.6 4.6 6 6M18 18l1.4 1.4M19.4 4.6 18 6M6 18l-1.4 1.4"/></svg>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 18a4 4 0 0 1-.2-8A5.5 5.5 0 0 1 17.5 9 4.5 4.5 0 0 1 18 18h-3"/><path d="m12 21 3-3-3-3m3 3H8"/></svg>
                     </span>
-                    <h3 class="text-sm font-bold uppercase tracking-wider sm:w-48 sm:shrink-0">Tecnologías</h3>
+                    <h3 class="text-sm font-bold uppercase tracking-wider sm:w-48 sm:shrink-0">Despliegue</h3>
                     <p class="ml-auto flex w-full flex-wrap items-baseline gap-x-3 gap-y-1 pl-12 text-lg sm:w-auto sm:pl-0">
-                        <span>Git</span><span class="text-slate-500" aria-hidden="true">/</span><span>GitHub</span><span class="text-slate-500" aria-hidden="true">/</span><span>Linux</span><span class="text-slate-500" aria-hidden="true">/</span><span>Jira</span><span class="text-slate-500" aria-hidden="true">/</span><span>Postman</span><span class="text-slate-500" aria-hidden="true">/</span><span>WinSCP</span><span class="text-slate-500" aria-hidden="true">/</span><span>Vercel</span><span class="text-slate-500" aria-hidden="true">/</span><span>Render</span><span class="text-slate-500" aria-hidden="true">/</span><span>Docker</span>
+                        <span>Vercel</span><span class="text-slate-500" aria-hidden="true">/</span><span>Render</span><span class="text-slate-500" aria-hidden="true">/</span><span>Docker</span><span class="text-slate-500" aria-hidden="true">/</span><span>Linux</span>
                     </p>
                 </li>
                 <li class="flex flex-wrap items-baseline gap-x-4 gap-y-2 border-b border-slate-700 py-5">
                     <span class="skill-category-icon" aria-hidden="true">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 12h8M13 9l3 3-3 3M5 5h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z"/></svg>
                     </span>
-                    <h3 class="text-sm font-bold uppercase tracking-wider sm:w-48 sm:shrink-0">Integración con APIs</h3>
+                    <h3 class="text-sm font-bold uppercase tracking-wider sm:w-60 sm:shrink-0">Integración con APIs</h3>
                     <p class="ml-auto flex w-full flex-wrap items-baseline gap-x-3 gap-y-1 pl-12 text-lg sm:w-auto sm:pl-0">
-                        <span>SUNAT</span><span class="text-slate-500" aria-hidden="true">/</span><span>RENIEC</span><span class="text-slate-500" aria-hidden="true">/</span><span>Entidades del Estado</span>
+                        <span>SUNAT</span><span class="text-slate-500" aria-hidden="true">/</span><span>RENIEC</span><span class="text-slate-500" aria-hidden="true">/</span><span>otras Entidades del Estado</span>
                     </p>
                 </li>
             </ol>
@@ -562,8 +569,8 @@
         <div class="container">
             <div class="grid grid-cols-12">
                 <div class="col-span-12 text-center">
-                    <h2 class="display-3 " style="color: #ffffff ">¿Interesado en  <span  class="texto-cambiable"style="color: rgb(119, 5, 5);">Trabajar Juntos </span> <span style="color: rgb(255, 255, 255);"> ?</span></h2>
-                    <p class="lead  ">Ponte en contacto conmigo para más información.</p>
+                    <h2 class="display-3" style="color: #ffffff">¿Interesado en <span class="texto-cambiable" style="color: rgb(119, 5, 5);">Trabajar Juntos</span><span style="color: rgb(255, 255, 255);">?</span></h2>
+                    <p class="lead">Cuéntame sobre tu proyecto, una idea o una vacante. Te responderé en menos de 24 horas.</p>
                     <hr class="my-4 text-slate-200">
                 </div>
             </div>
@@ -578,14 +585,14 @@
                                 </p>
                         </div>
                         <div class="mb-4">
-                                <label class="titulo mb-4">Telefono</label>
+                                <label class="titulo mb-4">Teléfono</label>
                                 <p class="mb-1 text-slate-200">
                                     <span class="icon-circle icon-form" aria-hidden="true"><svg class="inline-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L4 20l1.1-3.2A8.5 8.5 0 1 1 20 11.5Z"/><path d="M9 8.5c.3 2.4 2.1 4.2 4.5 4.5l1-1 2 1c-.2 1.2-1 2-2.2 2-3.7-.5-6.3-3.1-6.8-6.8 0-1.2.8-2 2-2.2l1 2-1.5.5Z"/></svg></span>
-                                    <a href="https://wa.me/51981902522" target="_blank" rel="noopener noreferrer" class="text-slate-200 no-underline">+51 981 902 522</a>
+                                    <a href="tel:+51981902522" class="contact-detail-link">+51 981 902 522</a>
                                 </p>
                         </div>
                         <div class="mb-4">
-                                <label class="titulo mb-4">Ubicacion</label>
+                                <label class="titulo mb-4">Ubicación</label>
                                 <p class="mb-1 text-slate-200">
                                     <span class="icon-circle icon-form" aria-hidden="true"><svg class="inline-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
                                     Chiclayo, Perú
@@ -600,6 +607,9 @@
                                 
                                 <a href="https://www.linkedin.com/in/edgar-junior-torres-chafloque-005899251/" class="contact-social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                                     <svg class="inline-svg-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.2 7.8a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM3.5 9.3h3.4V21H3.5V9.3Zm5.5 0h3.3v1.6h.1c.5-.9 1.6-2 3.4-2 3.6 0 4.2 2.3 4.2 5.2V21h-3.4v-6.1c0-1.5 0-3.4-2.1-3.4s-2.4 1.6-2.4 3.3V21H9V9.3Z"/></svg>
+                                </a>
+                                <a href="https://github.com/EDGARJTORRES" class="contact-social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                                    <svg class="inline-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
                                 </a>
                         </div>
                         </div>
@@ -618,8 +628,9 @@
                             <div class="input-container">
                                 <textarea name="mensaje" placeholder="Mensaje" class="glassmorphism" required></textarea>
                             </div>
+                            <p id="contact-form-status" class="contact-form-status" role="status" aria-live="polite" hidden></p>
                             <button class="button2" type="submit">
-                                <span class="button-content"><svg class="inline-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L4 20l1.1-3.2A8.5 8.5 0 1 1 20 11.5Z"/><path d="M9 8.5c.3 2.4 2.1 4.2 4.5 4.5l1-1 2 1c-.2 1.2-1 2-2.2 2-3.7-.5-6.3-3.1-6.8-6.8 0-1.2.8-2 2-2.2l1 2-1.5.5Z"/></svg> Enviar por WhatsApp</span>
+                                <span class="button-content"><svg class="inline-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg> Enviar</span>
                             </button>                              
                         </form>
                 </div>
@@ -636,7 +647,7 @@
             <div class="footer-grid">
                 <div class="footer-column footer-about">
                     <h5>Sobre Mí</h5>
-                    <p>Edgar Torres, egresado de Ingeniería de Sistemas e Informática y desarrollador de soluciones web y móviles para optimizar procesos institucionales y ciudadanos.</p>
+                    <p>Edgar Torres, egresado de Ingeniería de Sistemas e Informática y desarrollador de soluciones web y móviles para instituciones y ciudadanos.</p>
                 </div>
                 <nav class="footer-column footer-navigation" aria-label="Enlaces del pie de página">
                     <h5>Enlaces</h5>
@@ -667,7 +678,7 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 Edgar Torres Chafloque - Todos los derechos reservados</p>
+                <p>&copy; <span id="anio"></span> Edgar Torres Chafloque - Todos los derechos reservados</p>
             </div>
         </div>
     </footer>
